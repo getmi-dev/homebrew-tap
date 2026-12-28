@@ -1,30 +1,30 @@
 class Mi < Formula
   desc "Every harness, one interface — terminal UI for coding agent harnesses"
   homepage "https://getmi.dev"
-  version "0.1.0"
+  version "0.2.0"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/getmi-dev/mi/releases/download/v#{version}/mi-code-#{version}-darwin-arm64.tar.gz"
-      sha256 "c33ef5f96e91709c475a882d0a4e6800912ef2b03990a22e359669e4f5e93a81"
+      sha256 "82ba8f51b8216112bb9366cfad844f953fb48aa3dd65a665e9d422ddab4e1edf"
     end
 
     on_intel do
       url "https://github.com/getmi-dev/mi/releases/download/v#{version}/mi-code-#{version}-darwin-x64.tar.gz"
-      sha256 "53b1dfafd6e9f210eaa3cba4604936d2c1f89292ca08d4ea788967881c857bba"
+      sha256 "c3364873c6512eb5987e749ad2f030058cec8b8e642e7f04e78b190e785a8679"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/getmi-dev/mi/releases/download/v#{version}/mi-code-#{version}-linux-arm64.tar.gz"
-      sha256 "d4ebd48fbab9139eabcad297ce9e70f4db7591d1f99a75a95466e6db9b10c355"
+      sha256 "c4f200a1e3bd9c3ed42986b7780d798a23207deb2c06163df156facbd6987a75"
     end
 
     on_intel do
       url "https://github.com/getmi-dev/mi/releases/download/v#{version}/mi-code-#{version}-linux-x64.tar.gz"
-      sha256 "f0c4534fbb803ad26e487fd7e34900cf26f0858ada66793a31c1c70be98cd99d"
+      sha256 "d859671cc4ae89610ee7a8d2a996bf090ab0b130908aaf43151ae09d59f19430"
     end
   end
 
